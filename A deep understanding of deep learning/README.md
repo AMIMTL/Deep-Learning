@@ -2,10 +2,10 @@
 
 **Course source:** [Udemy - A deep understanding of deep learning (with Python intro)](https://www.udemy.com/course/deeplearning_x/)
 
-**Instructor:** Mike X Cohen  
+**Instructor:** Mike X Cohen , Tenured associate professor (2015-2022; Donders Institute, the Netherlands)
 **Last updated:** August 2026  
 **Total length:** ~57 hours 16 minutes (265 lectures, 32 sections)  
-**Status:** <-- ✅ Completed -->
+**Status:** <!-- ✅ Completed -->
 
 ## Course Overview
 This is a deep-dive course into deep learning using an experimental scientific approach. It goes beyond surface-level tutorials, covering the theory, mathematics, implementation, and intuition behind deep learning models. You will build, train, and evaluate neural networks in PyTorch with lots of hands-on examples and practice problems.
