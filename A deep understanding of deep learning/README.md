@@ -1,11 +1,11 @@
 # A Deep Understanding of Deep Learning
 
-**Course source:** [Udemy - A deep understanding of deep learning](https://www.udemy.com/course/deeplearning_x/)
+**Course source:** [Udemy - A deep understanding of deep learning (with Python intro)](https://www.udemy.com/course/deeplearning_x/)
 
 **Instructor:** Alexander Hagmann  
 **Last updated:** December 2025  
 **Total length:** ~13.5 hours (167 lectures, 17 sections)  
-**Status:** ~~✅ Completed~~
+**Status:** <!-- ✅ Completed -->
 
 ## Course Overview
 This is a data-driven course on Deep Learning. It goes beyond theory and rules, using rigorous backtesting and forward testing to identify and optimize trading strategies based on neural networks. You will build Python frameworks to code and test thousands of trading strategies quickly.
