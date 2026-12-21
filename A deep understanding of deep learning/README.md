@@ -1,53 +1,55 @@
-# A Deep Understanding of Deep Learning
+# A Deep Understanding of Deep Learning (with Python Intro)
 
 **Course source:** [Udemy - A deep understanding of deep learning (with Python intro)](https://www.udemy.com/course/deeplearning_x/)
 
-**Instructor:** Alexander Hagmann  
-**Last updated:** December 2025  
-**Total length:** ~13.5 hours (167 lectures, 17 sections)  
-**Status:** <!-- ✅ Completed -->
+**Instructor:** Mike X Cohen  
+**Last updated:** August 2026  
+**Total length:** ~57 hours 16 minutes (265 lectures, 32 sections)  
+**Status:** <-- ✅ Completed -->
 
 ## Course Overview
-This is a data-driven course on Deep Learning. It goes beyond theory and rules, using rigorous backtesting and forward testing to identify and optimize trading strategies based on neural networks. You will build Python frameworks to code and test thousands of trading strategies quickly.
+This is a deep-dive course into deep learning using an experimental scientific approach. It goes beyond surface-level tutorials, covering the theory, mathematics, implementation, and intuition behind deep learning models. You will build, train, and evaluate neural networks in PyTorch with lots of hands-on examples and practice problems.
 
 ## What You'll Learn
 
-### Deep Learning & Strategies
-- Artificial Neural Network (ANN) strategies
-- Convolutional Neural Network (CNN) strategies
-- Recurrent Neural Network (RNN) strategies
-- Long Short-Term Memory (LSTM) strategies
-- Transformer-based strategies
-- Reinforcement Learning strategies
-- Transfer Learning strategies
-- Combined strategies (using multiple architectures)
+### Deep Learning & Models
+- Theory and math underlying deep learning
+- Building artificial neural networks
+- Feedforward and convolutional network architectures
+- Building models in PyTorch
+- Calculus and code of gradient descent
+- Autoencoders and why they work
+- Transfer learning
+- Regularization for improving model performance
+- Optimizing weight initializations
+- Image convolution with predefined and learned kernels
+- Using GPUs for deep learning
+- Generative adversarial networks (GANs)
 
 ### Python & Data Analysis
-- Backtest and forward test trading strategies
-- Create interactive charts (Line, Volume, OHLC, Candlestick) with Plotly
-- Visualize indicators, trend lines, support and resistance levels
-- Use Pandas, NumPy, and Object-Oriented Programming (OOP) for trading
-- Load financial data from local files and the web
-- Build a `Financial Instrument` class for reusable analysis
+- Python from scratch (8+ hour coding tutorial appendix included)
+- PyTorch model construction and training
+- Google Colab for running code and GPU computations
+- Evaluating deep neural network performance
+- Fine-tuning metaparameters (optimizers, normalizations, learning rates)
 
 ## Prerequisites
-- **Not for complete Python beginners**
-- Basic Python coding skills (variables, data types, loops, functions)
-- Familiarity with Pandas, NumPy, and Matplotlib is recommended
-- Basic knowledge of trading/investing is helpful but not required
+- **No prior Python mastery required** — Python/PyTorch skills are taught in the course
+- A Google account (Google Colab is used as the Python IDE)
+- Basic math knowledge is helpful but not required
 
 ## Repository Contents
-- `/notebooks` - Jupyter notebooks for each architecture and strategy
-- `/data` - Financial datasets used in the course
-- `/scripts` - Python scripts for backtesting and visualization
-- `/projects` - Strategy implementations and optimization
-- `/appendix` - Time series analysis and OOP foundations
+- `/notebooks` - Jupyter notebooks for each deep learning topic
+- `/data` - Datasets used in the course
+- `/scripts` - Python scripts for model training and evaluation
+- `/projects` - Model implementations and experiments
+- `/appendix` - Python tutorial and mathematical foundations
 
 ## Key Libraries Used
-- Pandas & NumPy (data manipulation)
-- TensorFlow & PyTorch (deep learning)
-- Plotly (interactive visualization)
-- Matplotlib (static plots)
+- PyTorch (deep learning)
+- NumPy (numerical computing)
+- Matplotlib (visualization)
+- Google Colab (cloud execution environment)
 
 ## Notes
-This course emphasizes **practical, data-driven strategy validation**. You will learn to challenge trading ideas and identify which strategies are actually profitable.
+This course emphasizes **deep conceptual understanding and hands-on implementation**. It is designed for learners who want to truly understand how and why deep learning works — not just copy-paste code. You will learn when and how to select metaparameters, how to evaluate model performance, and how to modify existing models to solve new problems.
