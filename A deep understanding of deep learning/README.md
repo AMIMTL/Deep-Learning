@@ -2,7 +2,7 @@
 
 **Course source:** [Udemy - A deep understanding of deep learning (with Python intro)](https://www.udemy.com/course/deeplearning_x/)
 
-**Instructor:** Mike X Cohen , Tenured associate professor (2015-2022; Donders Institute, the Netherlands)
+**Instructor:** [Mike X Cohen , Tenured associate professor (2015-2022; Donders Institute, the Netherlands)](https://mikexcohen.com/index.html)
 **Last updated:** August 2026  
 **Total length:** ~57 hours 16 minutes (265 lectures, 32 sections)  
 **Status:** <!-- ✅ Completed -->
