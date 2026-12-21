@@ -1,4 +1,4 @@
-# ![A Deep Understanding of Deep Learning (with Python Intro)]<img width="1074" height="627" alt="image" src="https://github.com/user-attachments/assets/c9c5b4c0-cea2-476c-adb4-e7a06c568561" />
+# A Deep Understanding of Deep Learning (with Python Intro)<img width="1074" height="627" alt="image" src="https://github.com/user-attachments/assets/c9c5b4c0-cea2-476c-adb4-e7a06c568561" />
 
 
 **Course source:** [Udemy - A deep understanding of deep learning (with Python intro)](https://www.udemy.com/course/deeplearning_x/)
